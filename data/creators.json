@@ -1,0 +1,217 @@
+{
+ "updated": "2026-12-11",
+ "creators": [
+  {
+   "handle": "felix",
+   "name": "Felix Rieseberg",
+   "staff": true,
+   "bio": "I build things at Anthropic!",
+   "artifacts": 38,
+   "views": 1314000,
+   "links": [
+    "https://x.com/felixrieseberg",
+    "https://github.com/felixrieseberg",
+    "https://www.felixrieseberg.com/"
+   ],
+   "url": "https://claude.ai/u/felix"
+  },
+  {
+   "handle": "bye",
+   "name": "Robert Bye",
+   "staff": true,
+   "bio": "Product Manager at Anthropic",
+   "artifacts": 6,
+   "views": 127000,
+   "links": [
+    "https://x.com/RobertJBye"
+   ],
+   "url": "https://claude.ai/u/bye"
+  },
+  {
+   "handle": "martin",
+   "name": "Martin Amps",
+   "staff": true,
+   "bio": "is this thing on?",
+   "artifacts": 7,
+   "views": 78000,
+   "links": [
+    "https://x.com/martinamps",
+    "https://github.com/martinamps",
+    "https://ma.rtin.so/"
+   ],
+   "url": "https://claude.ai/u/martin"
+  },
+  {
+   "handle": "tammy",
+   "name": "Tammy Taabassum",
+   "staff": true,
+   "bio": "Designing @ Anthropic. ✻ Tinkerer ✻. Most of my best ideas and worst decisions happen at 3 am. Terminally curious.",
+   "artifacts": 9,
+   "views": 66000,
+   "links": [
+    "https://x.com/taamannae",
+    "https://taamannae.dev/"
+   ],
+   "url": "https://claude.ai/u/tammy"
+  },
+  {
+   "handle": "chris",
+   "name": "Christopher Su",
+   "staff": true,
+   "bio": "always curious",
+   "artifacts": 12,
+   "views": 61000,
+   "links": [
+    "https://threads.com/@christophersu"
+   ],
+   "url": "https://claude.ai/u/chris"
+  },
+  {
+   "handle": "kieran",
+   "name": "Kieran Klaassen",
+   "staff": false,
+   "bio": "Member of frontier team at Every.",
+   "artifacts": 1,
+   "views": 55000,
+   "links": [
+    "https://x.com/kieranklaassen",
+    "https://github.com/kieranklaassen",
+    "https://frontier.every.to/"
+   ],
+   "url": "https://claude.ai/u/kieran"
+  },
+  {
+   "handle": "boris",
+   "name": "boris",
+   "staff": true,
+   "bio": "",
+   "artifacts": 4,
+   "views": 52000,
+   "links": [
+    "https://x.com/bcherny",
+    "https://threads.com/@boris_cherny",
+    "https://github.com/bcherny"
+   ],
+   "url": "https://claude.ai/u/boris"
+  },
+  {
+   "handle": "kev",
+   "name": "Kevin Ngo",
+   "staff": false,
+   "bio": "I make art, animations, and games with AI",
+   "artifacts": 8,
+   "views": 24000,
+   "links": [
+    "https://x.com/kevin_t_ngo",
+    "https://kevintngo.com/"
+   ],
+   "url": "https://claude.ai/u/kev"
+  },
+  {
+   "handle": "sean",
+   "name": "Sean Strong",
+   "staff": true,
+   "bio": "Artifacts PM @ Anthropic",
+   "artifacts": 4,
+   "views": 23000,
+   "links": [
+    "https://x.com/sean_t_strong"
+   ],
+   "url": "https://claude.ai/u/sean"
+  },
+  {
+   "handle": "josefina",
+   "name": "Josefina",
+   "staff": true,
+   "bio": "learning @ anthropic!",
+   "artifacts": 5,
+   "views": 15000,
+   "links": [],
+   "url": "https://claude.ai/u/josefina"
+  },
+  {
+   "handle": "nathaniel",
+   "name": "Nate",
+   "staff": true,
+   "bio": "computer user and fool",
+   "artifacts": 2,
+   "views": 15000,
+   "links": [
+    "https://x.com/nateparrott",
+    "https://nateparrott.com/"
+   ],
+   "url": "https://claude.ai/u/nathaniel"
+  },
+  {
+   "handle": "cindy",
+   "name": "cindy",
+   "staff": false,
+   "bio": "designer & professional hobby hopper ₊˚⊹♡",
+   "artifacts": 2,
+   "views": 6856,
+   "links": [
+    "https://x.com/workcinprogress",
+    "https://www.cindyly.design/"
+   ],
+   "url": "https://claude.ai/u/cindy"
+  },
+  {
+   "handle": "hareem",
+   "name": "hareem",
+   "staff": true,
+   "bio": "taco bell enthusiast, product person",
+   "artifacts": 2,
+   "views": 4345,
+   "links": [],
+   "url": "https://claude.ai/u/hareem"
+  },
+  {
+   "handle": "dickson",
+   "name": "Dickson Tsai",
+   "staff": true,
+   "bio": "Member of Technical Staff at Claude Code and sports enthusiast 🏈 🏀 ⚾️ ⚽️ 🎾 ⛳️",
+   "artifacts": 2,
+   "views": 3350,
+   "links": [
+    "https://x.com/dickson_tsai",
+    "https://dicksontsai.com/"
+   ],
+   "url": "https://claude.ai/u/dickson"
+  },
+  {
+   "handle": "zaid",
+   "name": "Zaid",
+   "staff": false,
+   "bio": "Neurosurgery Resident",
+   "artifacts": 1,
+   "views": 2303,
+   "links": [],
+   "url": "https://claude.ai/u/zaid"
+  },
+  {
+   "handle": "ay",
+   "name": "Anna Yan",
+   "staff": true,
+   "bio": "infra person & leather worker",
+   "artifacts": 1,
+   "views": 1683,
+   "links": [
+    "https://www.instagram.com/annamadestuff"
+   ],
+   "url": "https://claude.ai/u/ay"
+  },
+  {
+   "handle": "newapp",
+   "name": "newapp",
+   "staff": false,
+   "bio": "",
+   "artifacts": 8,
+   "views": 188,
+   "links": [
+    "https://x.com/feng_yq",
+    "https://github.com/fengyiqicoder"
+   ],
+   "url": "https://claude.ai/u/newapp"
+  }
+ ]
+}

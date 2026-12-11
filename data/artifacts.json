@@ -1,0 +1,1333 @@
+{
+ "updated": "2026-12-11",
+ "source": "https://claude.ai/explore",
+ "artifacts": [
+  {
+   "id": "LtfjLCCNdyZCXapJaUf131",
+   "url": "https://claude.ai/artifact/LtfjLCCNdyZCXapJaUf131",
+   "title": "Signable E-Card",
+   "desc": "",
+   "handle": "felix",
+   "views": 148000,
+   "reuses": 7234,
+   "on_explore": [
+    "hero"
+   ],
+   "thumb": "assets/thumbs/LtfjLCCNdyZCXapJaUf131.jpg"
+  },
+  {
+   "id": "SpmmXzh6hLTm9xt6kUgeeh",
+   "url": "https://claude.ai/artifact/SpmmXzh6hLTm9xt6kUgeeh",
+   "title": "Deep Time - geological simulator",
+   "desc": "Create and simulate your own geolical events over millions of years",
+   "handle": "bye",
+   "views": 38000,
+   "reuses": 1221,
+   "on_explore": [
+    "c:Learning about the world around us"
+   ],
+   "thumb": "assets/thumbs/SpmmXzh6hLTm9xt6kUgeeh.jpg"
+  },
+  {
+   "id": "5RZXVxgjK2FK4gPWy7R3FH",
+   "url": "https://claude.ai/artifact/5RZXVxgjK2FK4gPWy7R3FH",
+   "title": "Living Cutaways - Famous cross sections",
+   "desc": "Animated and interactive cross sections of famous buildings, vehicles, and machinery.",
+   "handle": "bye",
+   "views": 28000,
+   "reuses": 984,
+   "on_explore": [
+    "c:Learning about the world around us"
+   ],
+   "thumb": "assets/thumbs/5RZXVxgjK2FK4gPWy7R3FH.jpg"
+  },
+  {
+   "id": "TB7hdJp5NKHBG3hfWLGetB",
+   "url": "https://claude.ai/artifact/TB7hdJp5NKHBG3hfWLGetB",
+   "title": "Kerr Black Hole",
+   "desc": "A spinning black hole ray-traced live in one HTML file. It gives you a short tour, then you can orbit it, watch a star smear into a ring behind it, or let go and fall through the horizon.",
+   "handle": "martin",
+   "views": 17000,
+   "reuses": 423,
+   "on_explore": [
+    "c:Learning about the world around us"
+   ],
+   "thumb": ""
+  },
+  {
+   "id": "VZ6Un8f7RzJArq7wqMrE72",
+   "url": "https://claude.ai/artifact/VZ6Un8f7RzJArq7wqMrE72",
+   "title": "Sheet City",
+   "desc": "Sheet City: A showcase for what can be done with HTML-in-Canvas features and Claude: a real spreadsheet whose numbers rise into a city of towers.",
+   "handle": "felix",
+   "views": 28000,
+   "reuses": 3789,
+   "on_explore": [
+    "featured"
+   ],
+   "thumb": "assets/thumbs/VZ6Un8f7RzJArq7wqMrE72.jpg"
+  },
+  {
+   "id": "EK419Htg3LQpG5iAgeusoR",
+   "url": "https://claude.ai/artifact/EK419Htg3LQpG5iAgeusoR",
+   "title": "San Francisco Cable Cars in 3D",
+   "desc": "A 3D guided tour of how San Francisco's cable cars grip a moving cable under the street, and how they survived from 1873 to today.",
+   "handle": "chris",
+   "views": 16000,
+   "reuses": 864,
+   "on_explore": [
+    "c:Places you can step into"
+   ],
+   "thumb": "assets/thumbs/EK419Htg3LQpG5iAgeusoR.jpg"
+  },
+  {
+   "id": "WgPzNowvy1DGy3jeXhzNMD",
+   "url": "https://claude.ai/artifact/WgPzNowvy1DGy3jeXhzNMD",
+   "title": "The Grand Markup",
+   "desc": "A HTML-in-Canvas demo showcasing how you can make a fun 3D hotel with HTML elements",
+   "handle": "felix",
+   "views": 10000,
+   "reuses": 157,
+   "on_explore": [
+    "c:Places you can step into"
+   ],
+   "thumb": "assets/thumbs/WgPzNowvy1DGy3jeXhzNMD.jpg"
+  },
+  {
+   "id": "59URTeykCLz2iKzs26uR2L",
+   "url": "https://claude.ai/artifact/59URTeykCLz2iKzs26uR2L",
+   "title": "Koi Pond in the Rain",
+   "desc": "A rainy koi pond seen from above: koi glide under lily pads and pink water lilies as tree shadows sway. Tap the water to send ripples and draw the fish in.",
+   "handle": "tammy",
+   "views": 3790,
+   "reuses": 201,
+   "on_explore": [
+    "c:Places you can step into"
+   ],
+   "thumb": "assets/thumbs/59URTeykCLz2iKzs26uR2L.jpg"
+  },
+  {
+   "id": "D5pdvChFfvxBsvVNb5KNCJ",
+   "url": "https://claude.ai/artifact/D5pdvChFfvxBsvVNb5KNCJ",
+   "title": "Lit Room",
+   "desc": "A showcase for what can be done with HTML-in-Canvas features and Claude: a room lit in real time by the live web page on its monitor.",
+   "handle": "felix",
+   "views": 12000,
+   "reuses": 477,
+   "on_explore": [
+    "c:Places you can step into"
+   ],
+   "thumb": "assets/thumbs/D5pdvChFfvxBsvVNb5KNCJ.jpg"
+  },
+  {
+   "id": "KdumHwgQqEz4VLgqujmH5F",
+   "url": "https://claude.ai/artifact/KdumHwgQqEz4VLgqujmH5F",
+   "title": "Night Garden Path",
+   "desc": "Walk a lantern-lit path through a garden at night, past a wisteria tunnel and a mirror pond to a glowing blossom tree, under an aurora and drifting lanterns.",
+   "handle": "tammy",
+   "views": 8355,
+   "reuses": 398,
+   "on_explore": [
+    "c:Places you can step into"
+   ],
+   "thumb": "assets/thumbs/KdumHwgQqEz4VLgqujmH5F.jpg"
+  },
+  {
+   "id": "RjZStie469yP8BUZGKAiUY",
+   "url": "https://claude.ai/artifact/RjZStie469yP8BUZGKAiUY",
+   "title": "Droste",
+   "desc": "",
+   "handle": "felix",
+   "views": 16000,
+   "reuses": 341,
+   "on_explore": [
+    "c:Things to play with"
+   ],
+   "thumb": "assets/thumbs/RjZStie469yP8BUZGKAiUY.jpg"
+  },
+  {
+   "id": "1xVGyvoE7LC9N3m1VGaUF4",
+   "url": "https://claude.ai/artifact/1xVGyvoE7LC9N3m1VGaUF4",
+   "title": "Sticker Pack",
+   "desc": "",
+   "handle": "cindy",
+   "views": 6653,
+   "reuses": 214,
+   "on_explore": [
+    "c:Things to play with"
+   ],
+   "thumb": "assets/thumbs/1xVGyvoE7LC9N3m1VGaUF4.jpg"
+  },
+  {
+   "id": "LBxDPoTQBmTgztAWUWUQBp",
+   "url": "https://claude.ai/artifact/LBxDPoTQBmTgztAWUWUQBp",
+   "title": "Dustline Rally",
+   "desc": "",
+   "handle": "bye",
+   "views": 14000,
+   "reuses": 683,
+   "on_explore": [
+    "c:Things to play with"
+   ],
+   "thumb": "assets/thumbs/LBxDPoTQBmTgztAWUWUQBp.jpg"
+  },
+  {
+   "id": "NfKoLhxvZ9AcX32i9CBvHU",
+   "url": "https://claude.ai/artifact/NfKoLhxvZ9AcX32i9CBvHU",
+   "title": "Swarm",
+   "desc": "",
+   "handle": "felix",
+   "views": 6917,
+   "reuses": 147,
+   "on_explore": [
+    "c:Things to play with"
+   ],
+   "thumb": "assets/thumbs/NfKoLhxvZ9AcX32i9CBvHU.jpg"
+  },
+  {
+   "id": "Y8uZf2xz48joUiM1nPhxLW",
+   "url": "https://claude.ai/artifact/Y8uZf2xz48joUiM1nPhxLW",
+   "title": "Knitted Page",
+   "desc": "",
+   "handle": "felix",
+   "views": 7509,
+   "reuses": 115,
+   "on_explore": [
+    "c:Things to play with"
+   ],
+   "thumb": "assets/thumbs/Y8uZf2xz48joUiM1nPhxLW.jpg"
+  },
+  {
+   "id": "CxxmVRwFgSmV9xB7XFsjbf",
+   "url": "https://claude.ai/artifact/CxxmVRwFgSmV9xB7XFsjbf",
+   "title": "Rainpane",
+   "desc": "",
+   "handle": "felix",
+   "views": 8006,
+   "reuses": 133,
+   "on_explore": [
+    "c:Things to play with"
+   ],
+   "thumb": "assets/thumbs/CxxmVRwFgSmV9xB7XFsjbf.jpg"
+  },
+  {
+   "id": "287yYEVG3FekMqofmJkUki",
+   "url": "https://claude.ai/artifact/287yYEVG3FekMqofmJkUki",
+   "title": "Six Apps, One Cube",
+   "desc": "",
+   "handle": "felix",
+   "views": 6715,
+   "reuses": 122,
+   "on_explore": [
+    "c:Things to play with"
+   ],
+   "thumb": "assets/thumbs/287yYEVG3FekMqofmJkUki.jpg"
+  },
+  {
+   "id": "YLk8PESrskZLHiAiyqUZHN",
+   "url": "https://claude.ai/artifact/YLk8PESrskZLHiAiyqUZHN",
+   "title": "Event Horizon",
+   "desc": "",
+   "handle": "felix",
+   "views": 7025,
+   "reuses": 81,
+   "on_explore": [
+    "c:Things to play with"
+   ],
+   "thumb": "assets/thumbs/YLk8PESrskZLHiAiyqUZHN.jpg"
+  },
+  {
+   "id": "HGJRkas2J1QTVjctgi5A7V",
+   "url": "https://claude.ai/artifact/HGJRkas2J1QTVjctgi5A7V",
+   "title": "Jelly",
+   "desc": "",
+   "handle": "felix",
+   "views": 6804,
+   "reuses": 67,
+   "on_explore": [
+    "c:Things to play with"
+   ],
+   "thumb": "assets/thumbs/HGJRkas2J1QTVjctgi5A7V.jpg"
+  },
+  {
+   "id": "WEmmb18oUbyCSkYyB1JMiB",
+   "url": "https://claude.ai/artifact/WEmmb18oUbyCSkYyB1JMiB",
+   "title": "Ink",
+   "desc": "",
+   "handle": "felix",
+   "views": 6163,
+   "reuses": 98,
+   "on_explore": [
+    "c:Things to play with"
+   ],
+   "thumb": "assets/thumbs/WEmmb18oUbyCSkYyB1JMiB.jpg"
+  },
+  {
+   "id": "JPS63oh1RFZrzMaZc2eCGz",
+   "url": "https://claude.ai/artifact/JPS63oh1RFZrzMaZc2eCGz",
+   "title": "Team Zine",
+   "desc": "A digital magazine with embedded prototypes, charts, and sign-up form",
+   "handle": "sean",
+   "views": 11000,
+   "reuses": 1048,
+   "on_explore": [
+    "team"
+   ],
+   "thumb": "assets/thumbs/JPS63oh1RFZrzMaZc2eCGz.jpg"
+  },
+  {
+   "id": "2Wfex1FG7KvE2h7JCjE2Jj",
+   "url": "https://claude.ai/artifact/2Wfex1FG7KvE2h7JCjE2Jj",
+   "title": "Team Standup",
+   "desc": "A fun interactive standup artifact for your team to share updates, status, and blockers",
+   "handle": "sean",
+   "views": 8857,
+   "reuses": 398,
+   "on_explore": [
+    "team"
+   ],
+   "thumb": "assets/thumbs/2Wfex1FG7KvE2h7JCjE2Jj.jpg"
+  },
+  {
+   "id": "FcCuRn2WfASyx1AkWKwETr",
+   "url": "https://claude.ai/artifact/FcCuRn2WfASyx1AkWKwETr",
+   "title": "Kudos Garden",
+   "desc": "A shared garden where every thank-you grows a flower in a teammate's plot.",
+   "handle": "kev",
+   "views": 21000,
+   "reuses": 582,
+   "on_explore": [
+    "team"
+   ],
+   "thumb": "assets/thumbs/FcCuRn2WfASyx1AkWKwETr.jpg"
+  },
+  {
+   "id": "NKi2K8pC3KiP8tYFwA97H1",
+   "url": "https://claude.ai/artifact/NKi2K8pC3KiP8tYFwA97H1",
+   "title": "Holiday Party Invite & RSVP",
+   "desc": "An interactive RSVP invite for your next big event",
+   "handle": "sean",
+   "views": 3619,
+   "reuses": 119,
+   "on_explore": [
+    "team"
+   ],
+   "thumb": "assets/thumbs/NKi2K8pC3KiP8tYFwA97H1.jpg"
+  },
+  {
+   "id": "SNCnu92Jujz7ihZxxXqBiR",
+   "url": "https://claude.ai/artifact/SNCnu92Jujz7ihZxxXqBiR",
+   "title": "Hackathon HQ",
+   "desc": "Project submission, demos and voting in one place :)",
+   "handle": "nathaniel",
+   "views": 14000,
+   "reuses": 341,
+   "on_explore": [
+    "team"
+   ],
+   "thumb": "assets/thumbs/SNCnu92Jujz7ihZxxXqBiR.jpg"
+  },
+  {
+   "id": "VZyME3LvtK7AGzHAQ4DW8Y",
+   "url": "https://claude.ai/artifact/VZyME3LvtK7AGzHAQ4DW8Y",
+   "title": "Icebreaker Gumball Machine",
+   "desc": "turn the knob to see how well you know your teammates with this icebreaker gumball machine!",
+   "handle": "hareem",
+   "views": 2065,
+   "reuses": 84,
+   "on_explore": [
+    "team"
+   ],
+   "thumb": "assets/thumbs/VZyME3LvtK7AGzHAQ4DW8Y.jpg"
+  },
+  {
+   "id": "RqiyFGf1noNDMCHWHtVk72",
+   "url": "https://claude.ai/artifact/RqiyFGf1noNDMCHWHtVk72",
+   "title": "Office Designer & Seating Planner",
+   "desc": "Do you work in an office? Is it cute yet? Do people sometimes need to switch desks? Use this planner to solve all your problems!",
+   "handle": "felix",
+   "views": 9306,
+   "reuses": 938,
+   "on_explore": [
+    "team"
+   ],
+   "thumb": "assets/thumbs/RqiyFGf1noNDMCHWHtVk72.jpg"
+  },
+  {
+   "id": "A4FarqA7u6ibQ9N5vnaHuh",
+   "url": "https://claude.ai/artifact/A4FarqA7u6ibQ9N5vnaHuh",
+   "title": "New hire guide",
+   "desc": "An illustrated trail map for a new hire's first 90 days. Click each stop to check off goals, people to meet and tools to learn. Duplicate it as a template.",
+   "handle": "tammy",
+   "views": 6940,
+   "reuses": 555,
+   "on_explore": [
+    "team"
+   ],
+   "thumb": "assets/thumbs/A4FarqA7u6ibQ9N5vnaHuh.jpg"
+  },
+  {
+   "id": "BRAHnSCoAC2sS2oPL8JzrB",
+   "url": "https://claude.ai/artifact/BRAHnSCoAC2sS2oPL8JzrB",
+   "title": "Win Jar",
+   "desc": "a place for you and your team to celebrate your wins!",
+   "handle": "hareem",
+   "views": 2280,
+   "reuses": 80,
+   "on_explore": [
+    "team"
+   ],
+   "thumb": "assets/thumbs/BRAHnSCoAC2sS2oPL8JzrB.jpg"
+  },
+  {
+   "id": "7d2vF74H3Hu16kgBFdMyhG",
+   "url": "https://claude.ai/artifact/7d2vF74H3Hu16kgBFdMyhG",
+   "title": "Noise Lab",
+   "desc": "Make gradients, halftones and dust textures from dots. You can choose a gradient, a mesh or an even tone, add cloudy or gritty variation.",
+   "handle": "tammy",
+   "views": 14000,
+   "reuses": 406,
+   "on_explore": [
+    "creative"
+   ],
+   "thumb": "assets/thumbs/7d2vF74H3Hu16kgBFdMyhG.jpg"
+  },
+  {
+   "id": "MkVZoHjemZLwgbxxFWZHzQ",
+   "url": "https://claude.ai/artifact/MkVZoHjemZLwgbxxFWZHzQ",
+   "title": "Brightloom - Professional photo editor",
+   "desc": "Brightloom is a desktop and mobile photo editor supporting all image formats including RAW, with custom presets and film effects",
+   "handle": "bye",
+   "views": 44000,
+   "reuses": 2858,
+   "on_explore": [
+    "hero",
+    "creative"
+   ],
+   "thumb": "assets/thumbs/MkVZoHjemZLwgbxxFWZHzQ.jpg"
+  },
+  {
+   "id": "K4jktGhp2cuAzxqx9dBBnR",
+   "url": "https://claude.ai/artifact/K4jktGhp2cuAzxqx9dBBnR",
+   "title": "Letterhand",
+   "desc": "Create a font with your own hand writing to use everyday or share with friends. You can draw a font of any kind you like.",
+   "handle": "tammy",
+   "views": 10000,
+   "reuses": 452,
+   "on_explore": [
+    "creative"
+   ],
+   "thumb": "assets/thumbs/K4jktGhp2cuAzxqx9dBBnR.jpg"
+  },
+  {
+   "id": "XvefJcdVN3vJnA2CwpZqgW",
+   "url": "https://claude.ai/artifact/XvefJcdVN3vJnA2CwpZqgW",
+   "title": "Good Company Color Palettes",
+   "desc": "Automatically find good color palettes matching an input color, photo, or (thanks to Claude) idea.",
+   "handle": "felix",
+   "views": 3735,
+   "reuses": 546,
+   "on_explore": [
+    "creative"
+   ],
+   "thumb": "assets/thumbs/XvefJcdVN3vJnA2CwpZqgW.jpg"
+  },
+  {
+   "id": "CVD9agxsE43Mu57qtgSrb2",
+   "url": "https://claude.ai/artifact/CVD9agxsE43Mu57qtgSrb2",
+   "title": "Icons in motion",
+   "desc": "Every Lucide icon, brought to life. Bells ring, planes take off, hearts beat. Plain SVG you can copy, recolor and drop right into your project.",
+   "handle": "tammy",
+   "views": 5197,
+   "reuses": 690,
+   "on_explore": [
+    "creative"
+   ],
+   "thumb": "assets/thumbs/CVD9agxsE43Mu57qtgSrb2.jpg"
+  },
+  {
+   "id": "7F7df9ykZ1u6AhAauxNnTD",
+   "url": "https://claude.ai/artifact/7F7df9ykZ1u6AhAauxNnTD",
+   "title": "Glass text editor",
+   "desc": "A playful 3D sketchpad for drawing in liquid glass. Scribble shapes and words, pick a material, and watch them bend light while jellyfish drift by.",
+   "handle": "tammy",
+   "views": 2766,
+   "reuses": 160,
+   "on_explore": [
+    "creative"
+   ],
+   "thumb": "assets/thumbs/7F7df9ykZ1u6AhAauxNnTD.jpg"
+  },
+  {
+   "id": "Jrv4nScN3sjbrJCdT95bSy",
+   "url": "https://claude.ai/artifact/Jrv4nScN3sjbrJCdT95bSy",
+   "title": "Draw Anything",
+   "desc": "Learn to draw with Claude as your guide. Start from one of your own photos, have Claude check your work, and save a sketchbook of your finished drawings.",
+   "handle": "josefina",
+   "views": 6292,
+   "reuses": 607,
+   "on_explore": [
+    "creative"
+   ],
+   "thumb": "assets/thumbs/Jrv4nScN3sjbrJCdT95bSy.jpg"
+  },
+  {
+   "id": "9KALhm328samky5h1d7ux7",
+   "url": "https://claude.ai/artifact/9KALhm328samky5h1d7ux7",
+   "title": "Garden Planner",
+   "desc": "Plan a vegetable, herb and flower garden. Find your zone by ZIP code, choose plants, and get planting dates, a bed drawn to scale and a care guide.",
+   "handle": "josefina",
+   "views": 6255,
+   "reuses": 535,
+   "on_explore": [
+    "personal"
+   ],
+   "thumb": "assets/thumbs/9KALhm328samky5h1d7ux7.jpg"
+  },
+  {
+   "id": "FcPsqV5zVxDwn2P3Ce1tt9",
+   "url": "https://claude.ai/artifact/FcPsqV5zVxDwn2P3Ce1tt9",
+   "title": "Leather Pattern Bench",
+   "desc": "Design a leather pattern on a cutting mat, watch it sew up in 3D, and get ready-to-print true-scale patterns!",
+   "handle": "ay",
+   "views": 1683,
+   "reuses": 107,
+   "on_explore": [
+    "personal"
+   ],
+   "thumb": "assets/thumbs/FcPsqV5zVxDwn2P3Ce1tt9.jpg"
+  },
+  {
+   "id": "QTNptEkt2RJK7qngF45bcp",
+   "url": "https://claude.ai/artifact/QTNptEkt2RJK7qngF45bcp",
+   "title": "Fogline - Bay Area Cycle Planner",
+   "desc": "Plan awesome rides based on bridges/ferries/elevation/distance etc!",
+   "handle": "martin",
+   "views": 17000,
+   "reuses": 544,
+   "on_explore": [
+    "personal"
+   ],
+   "thumb": "assets/thumbs/QTNptEkt2RJK7qngF45bcp.jpg"
+  },
+  {
+   "id": "BM3vaynEaknjUER9mNdLkN",
+   "url": "https://claude.ai/artifact/BM3vaynEaknjUER9mNdLkN",
+   "title": "Sportifacts 3D",
+   "desc": "Explore an ideal tennis serve, golf swing, baseball pitch, or jump shot in 3D.",
+   "handle": "dickson",
+   "views": 3350,
+   "reuses": 243,
+   "on_explore": [
+    "personal"
+   ],
+   "thumb": "assets/thumbs/BM3vaynEaknjUER9mNdLkN.jpg"
+  },
+  {
+   "id": "5P4NvsDiwWaoUaTGWUvSpH",
+   "url": "https://claude.ai/artifact/5P4NvsDiwWaoUaTGWUvSpH",
+   "title": "Trajectory Lab",
+   "desc": "Lumbar pedicle screw trainer (L1–L5) on real CT anatomy",
+   "handle": "zaid",
+   "views": 2303,
+   "reuses": 55,
+   "on_explore": [
+    "personal"
+   ],
+   "thumb": "assets/thumbs/5P4NvsDiwWaoUaTGWUvSpH.jpg"
+  },
+  {
+   "id": "VYTNG7sxfM26e9qhHxCCxF",
+   "url": "https://claude.ai/artifact/VYTNG7sxfM26e9qhHxCCxF",
+   "title": "Universal File Converter",
+   "desc": "Convert files between 350 formats in your browser. Preview your file as PDF, Word, EPUB and more, then save. Nothing is uploaded.",
+   "handle": "boris",
+   "views": 8437,
+   "reuses": 1723,
+   "on_explore": [
+    "personal"
+   ],
+   "thumb": "assets/thumbs/VYTNG7sxfM26e9qhHxCCxF.jpg"
+  },
+  {
+   "id": "TvvLkt8FKxcMDBV2Xw7yRM",
+   "url": "https://claude.ai/artifact/TvvLkt8FKxcMDBV2Xw7yRM",
+   "title": "My family tree",
+   "desc": "A living family tree you can explore in 3D or flat view: add parents, partners, siblings and kids, upload photos, write bios, and watch new branches grow.",
+   "handle": "tammy",
+   "views": 7760,
+   "reuses": 654,
+   "on_explore": [
+    "personal"
+   ],
+   "thumb": "assets/thumbs/TvvLkt8FKxcMDBV2Xw7yRM.jpg"
+  },
+  {
+   "id": "S12CtWKZN6D2yrnwytDC9E",
+   "url": "https://claude.ai/artifact/S12CtWKZN6D2yrnwytDC9E",
+   "title": "Scientific Calculator",
+   "desc": "",
+   "handle": "boris",
+   "views": 309,
+   "reuses": 15,
+   "on_explore": [],
+   "thumb": "assets/thumbs/S12CtWKZN6D2yrnwytDC9E.jpg"
+  },
+  {
+   "id": "RdE6uE7WozcP2MLfx3BDky",
+   "url": "https://claude.ai/artifact/RdE6uE7WozcP2MLfx3BDky",
+   "title": "Home Depot, Illustrated",
+   "desc": "",
+   "handle": "boris",
+   "views": 40000,
+   "reuses": 20,
+   "on_explore": [],
+   "thumb": "assets/thumbs/RdE6uE7WozcP2MLfx3BDky.jpg"
+  },
+  {
+   "id": "MSUpYQnxkXoCFR53kN2QBp",
+   "url": "https://claude.ai/artifact/MSUpYQnxkXoCFR53kN2QBp",
+   "title": "Night Vault",
+   "desc": "",
+   "handle": "boris",
+   "views": 4083,
+   "reuses": 4,
+   "on_explore": [],
+   "thumb": "assets/thumbs/MSUpYQnxkXoCFR53kN2QBp.jpg"
+  },
+  {
+   "id": "Sk2eec5Tz2tofiHUnTRe9b",
+   "url": "https://claude.ai/artifact/Sk2eec5Tz2tofiHUnTRe9b",
+   "title": "Zone One - Open world London",
+   "desc": "",
+   "handle": "bye",
+   "views": 1933,
+   "reuses": 45,
+   "on_explore": [],
+   "thumb": "assets/thumbs/Sk2eec5Tz2tofiHUnTRe9b.jpg"
+  },
+  {
+   "id": "EMvg6Qpz4eP1XekiurZm26",
+   "url": "https://claude.ai/artifact/EMvg6Qpz4eP1XekiurZm26",
+   "title": "Triage — The minimal email inbox",
+   "desc": "",
+   "handle": "bye",
+   "views": 585,
+   "reuses": 57,
+   "on_explore": [],
+   "thumb": "assets/thumbs/EMvg6Qpz4eP1XekiurZm26.jpg"
+  },
+  {
+   "id": "71ZmZ1wL6Lr27H72dsuVKR",
+   "url": "https://claude.ai/artifact/71ZmZ1wL6Lr27H72dsuVKR",
+   "title": "The Battle of Trafalgar",
+   "desc": "",
+   "handle": "chris",
+   "views": 41000,
+   "reuses": 1173,
+   "on_explore": [
+    "hero"
+   ],
+   "thumb": "assets/thumbs/71ZmZ1wL6Lr27H72dsuVKR.jpg"
+  },
+  {
+   "id": "JtuVZvutuvqwZdHpCFfUwg",
+   "url": "https://claude.ai/artifact/JtuVZvutuvqwZdHpCFfUwg",
+   "title": "Mini Rack Planner",
+   "desc": "",
+   "handle": "chris",
+   "views": 1290,
+   "reuses": 20,
+   "on_explore": [],
+   "thumb": "assets/thumbs/JtuVZvutuvqwZdHpCFfUwg.jpg"
+  },
+  {
+   "id": "3Sv7cdEoQavikiA98m8Av1",
+   "url": "https://claude.ai/artifact/3Sv7cdEoQavikiA98m8Av1",
+   "title": "Busy Sign",
+   "desc": "",
+   "handle": "chris",
+   "views": 1145,
+   "reuses": 22,
+   "on_explore": [],
+   "thumb": "assets/thumbs/3Sv7cdEoQavikiA98m8Av1.jpg"
+  },
+  {
+   "id": "55THhRB3mvyHJ8cYfcCvec",
+   "url": "https://claude.ai/artifact/55THhRB3mvyHJ8cYfcCvec",
+   "title": "Every Street SF",
+   "desc": "",
+   "handle": "chris",
+   "views": 2,
+   "reuses": 4,
+   "on_explore": [],
+   "thumb": "assets/thumbs/55THhRB3mvyHJ8cYfcCvec.jpg"
+  },
+  {
+   "id": "AaQJ9cfoXV8yGX3wjYxkSE",
+   "url": "https://claude.ai/artifact/AaQJ9cfoXV8yGX3wjYxkSE",
+   "title": "Buzzer Beater",
+   "desc": "",
+   "handle": "chris",
+   "views": 57,
+   "reuses": 9,
+   "on_explore": [],
+   "thumb": "assets/thumbs/AaQJ9cfoXV8yGX3wjYxkSE.jpg"
+  },
+  {
+   "id": "PS3vniGXc6qWHaqcJwDhq2",
+   "url": "https://claude.ai/artifact/PS3vniGXc6qWHaqcJwDhq2",
+   "title": "Pitch Practice",
+   "desc": "",
+   "handle": "chris",
+   "views": 55,
+   "reuses": 6,
+   "on_explore": [],
+   "thumb": "assets/thumbs/PS3vniGXc6qWHaqcJwDhq2.jpg"
+  },
+  {
+   "id": "9Sa8BHZj9NcDszJp9KLUH1",
+   "url": "https://claude.ai/artifact/9Sa8BHZj9NcDszJp9KLUH1",
+   "title": "The Bombe",
+   "desc": "",
+   "handle": "chris",
+   "views": 120,
+   "reuses": 2,
+   "on_explore": [],
+   "thumb": "assets/thumbs/9Sa8BHZj9NcDszJp9KLUH1.jpg"
+  },
+  {
+   "id": "Lukxs5EwFxfN9S7vvXyM7b",
+   "url": "https://claude.ai/artifact/Lukxs5EwFxfN9S7vvXyM7b",
+   "title": "The People's Railway",
+   "desc": "",
+   "handle": "chris",
+   "views": 288,
+   "reuses": 8,
+   "on_explore": [],
+   "thumb": "assets/thumbs/Lukxs5EwFxfN9S7vvXyM7b.jpg"
+  },
+  {
+   "id": "WxZR8FCRqHW4LdGN3if1Nk",
+   "url": "https://claude.ai/artifact/WxZR8FCRqHW4LdGN3if1Nk",
+   "title": "24-0 Grand Prix Draft",
+   "desc": "",
+   "handle": "chris",
+   "views": 131,
+   "reuses": 5,
+   "on_explore": [],
+   "thumb": "assets/thumbs/WxZR8FCRqHW4LdGN3if1Nk.jpg"
+  },
+  {
+   "id": "TeDSiPmQiyFymZjn8HV1vo",
+   "url": "https://claude.ai/artifact/TeDSiPmQiyFymZjn8HV1vo",
+   "title": "Tabletop Abacus",
+   "desc": "",
+   "handle": "chris",
+   "views": 44,
+   "reuses": 2,
+   "on_explore": [],
+   "thumb": "assets/thumbs/TeDSiPmQiyFymZjn8HV1vo.jpg"
+  },
+  {
+   "id": "HnXpP2pgtrx61CxdxEe5GN",
+   "url": "https://claude.ai/artifact/HnXpP2pgtrx61CxdxEe5GN",
+   "title": "Projection Atlas",
+   "desc": "",
+   "handle": "chris",
+   "views": 39,
+   "reuses": 5,
+   "on_explore": [],
+   "thumb": "assets/thumbs/HnXpP2pgtrx61CxdxEe5GN.jpg"
+  },
+  {
+   "id": "Gh2Fk7fAAj2G4o7AEbzMqx",
+   "url": "https://claude.ai/artifact/Gh2Fk7fAAj2G4o7AEbzMqx",
+   "title": "fuzzy blanket",
+   "desc": "",
+   "handle": "cindy",
+   "views": 203,
+   "reuses": 4,
+   "on_explore": [],
+   "thumb": "assets/thumbs/Gh2Fk7fAAj2G4o7AEbzMqx.jpg"
+  },
+  {
+   "id": "6AywEc9m7dqcQSiW1d3TeJ",
+   "url": "https://claude.ai/artifact/6AywEc9m7dqcQSiW1d3TeJ",
+   "title": "Sportifacts Playbook",
+   "desc": "",
+   "handle": "dickson",
+   "views": null,
+   "reuses": 7,
+   "on_explore": [],
+   "thumb": "assets/thumbs/6AywEc9m7dqcQSiW1d3TeJ.jpg"
+  },
+  {
+   "id": "9j53nCVcrSdZyCHtxUZkWJ",
+   "url": "https://claude.ai/artifact/9j53nCVcrSdZyCHtxUZkWJ",
+   "title": "Felix's Demo Apps",
+   "desc": "",
+   "handle": "felix",
+   "views": 57000,
+   "reuses": 444,
+   "on_explore": [],
+   "thumb": "assets/thumbs/9j53nCVcrSdZyCHtxUZkWJ.jpg"
+  },
+  {
+   "id": "J6x28oudNk3GYzmq6dV7KL",
+   "url": "https://claude.ai/artifact/J6x28oudNk3GYzmq6dV7KL",
+   "title": "Slow Water Studio",
+   "desc": "",
+   "handle": "felix",
+   "views": 192,
+   "reuses": 4,
+   "on_explore": [],
+   "thumb": "assets/thumbs/J6x28oudNk3GYzmq6dV7KL.jpg"
+  },
+  {
+   "id": "XgM7ai2k4DRyXrUXjLGDng",
+   "url": "https://claude.ai/artifact/XgM7ai2k4DRyXrUXjLGDng",
+   "title": "Osaka Corner",
+   "desc": "",
+   "handle": "felix",
+   "views": 1833,
+   "reuses": 13,
+   "on_explore": [],
+   "thumb": "assets/thumbs/XgM7ai2k4DRyXrUXjLGDng.jpg"
+  },
+  {
+   "id": "EjPMABAodn4iKjH5hu9wYn",
+   "url": "https://claude.ai/artifact/EjPMABAodn4iKjH5hu9wYn",
+   "title": "Universal File Converter",
+   "desc": "",
+   "handle": "felix",
+   "views": 109,
+   "reuses": 27,
+   "on_explore": [],
+   "thumb": "assets/thumbs/EjPMABAodn4iKjH5hu9wYn.jpg"
+  },
+  {
+   "id": "3fQ6QNqFaxGVjt8xZa2WCm",
+   "url": "https://claude.ai/artifact/3fQ6QNqFaxGVjt8xZa2WCm",
+   "title": "Marrow Body Atlas",
+   "desc": "",
+   "handle": "felix",
+   "views": 4798,
+   "reuses": 44,
+   "on_explore": [],
+   "thumb": "assets/thumbs/3fQ6QNqFaxGVjt8xZa2WCm.jpg"
+  },
+  {
+   "id": "HPtmhTpoSdHmRKNCJEUsoS",
+   "url": "https://claude.ai/artifact/HPtmhTpoSdHmRKNCJEUsoS",
+   "title": "Wryneck Image Editor",
+   "desc": "",
+   "handle": "felix",
+   "views": 23000,
+   "reuses": 40,
+   "on_explore": [],
+   "thumb": "assets/thumbs/HPtmhTpoSdHmRKNCJEUsoS.jpg"
+  },
+  {
+   "id": "75cGBx19aZZXjWdbqUhmy1",
+   "url": "https://claude.ai/artifact/75cGBx19aZZXjWdbqUhmy1",
+   "title": "Nori Desktop Shark",
+   "desc": "",
+   "handle": "felix",
+   "views": 2345,
+   "reuses": 29,
+   "on_explore": [],
+   "thumb": "assets/thumbs/75cGBx19aZZXjWdbqUhmy1.jpg"
+  },
+  {
+   "id": "UtJhPrH24ejRTTWRtohwbx",
+   "url": "https://claude.ai/artifact/UtJhPrH24ejRTTWRtohwbx",
+   "title": "Phosphor File Manager",
+   "desc": "",
+   "handle": "felix",
+   "views": 22000,
+   "reuses": 28,
+   "on_explore": [],
+   "thumb": "assets/thumbs/UtJhPrH24ejRTTWRtohwbx.jpg"
+  },
+  {
+   "id": "NSkw2jaPZdkdqkrVfswSGc",
+   "url": "https://claude.ai/artifact/NSkw2jaPZdkdqkrVfswSGc",
+   "title": "Vitals System Monitor",
+   "desc": "",
+   "handle": "felix",
+   "views": 27000,
+   "reuses": 46,
+   "on_explore": [],
+   "thumb": "assets/thumbs/NSkw2jaPZdkdqkrVfswSGc.jpg"
+  },
+  {
+   "id": "NgxsX1T532CkDLnegVwoKE",
+   "url": "https://claude.ai/artifact/NgxsX1T532CkDLnegVwoKE",
+   "title": "Footprint Disk Space Explorer",
+   "desc": "",
+   "handle": "felix",
+   "views": 5536,
+   "reuses": 19,
+   "on_explore": [],
+   "thumb": "assets/thumbs/NgxsX1T532CkDLnegVwoKE.jpg"
+  },
+  {
+   "id": "BDCr8b2L6rbJQXhsztAL2x",
+   "url": "https://claude.ai/artifact/BDCr8b2L6rbJQXhsztAL2x",
+   "title": "Sift Folder Automations",
+   "desc": "",
+   "handle": "felix",
+   "views": 21000,
+   "reuses": 35,
+   "on_explore": [],
+   "thumb": "assets/thumbs/BDCr8b2L6rbJQXhsztAL2x.jpg"
+  },
+  {
+   "id": "KJZ1RnWQgTbUe531BtzDik",
+   "url": "https://claude.ai/artifact/KJZ1RnWQgTbUe531BtzDik",
+   "title": "Tally Todo App",
+   "desc": "",
+   "handle": "felix",
+   "views": 3227,
+   "reuses": 21,
+   "on_explore": [],
+   "thumb": ""
+  },
+  {
+   "id": "5wiYBbpnSkHbGFsxtAGXsd",
+   "url": "https://claude.ai/artifact/5wiYBbpnSkHbGFsxtAGXsd",
+   "title": "Debris Space Junk Tracker",
+   "desc": "",
+   "handle": "felix",
+   "views": 2513,
+   "reuses": 10,
+   "on_explore": [],
+   "thumb": "assets/thumbs/5wiYBbpnSkHbGFsxtAGXsd.jpg"
+  },
+  {
+   "id": "F7x4kyQTeLZaHcPzWvQdYT",
+   "url": "https://claude.ai/artifact/F7x4kyQTeLZaHcPzWvQdYT",
+   "title": "Alcove Apartment Planner",
+   "desc": "",
+   "handle": "felix",
+   "views": 3143,
+   "reuses": 13,
+   "on_explore": [],
+   "thumb": "assets/thumbs/F7x4kyQTeLZaHcPzWvQdYT.jpg"
+  },
+  {
+   "id": "CsY7W4pcs1L6YD2ugE1m6Q",
+   "url": "https://claude.ai/artifact/CsY7W4pcs1L6YD2ugE1m6Q",
+   "title": "Bonsai Break Reminder",
+   "desc": "",
+   "handle": "felix",
+   "views": 3766,
+   "reuses": 10,
+   "on_explore": [],
+   "thumb": ""
+  },
+  {
+   "id": "BKGBk584YpYtxBebEQsYSm",
+   "url": "https://claude.ai/artifact/BKGBk584YpYtxBebEQsYSm",
+   "title": "The Paper Desk",
+   "desc": "",
+   "handle": "felix",
+   "views": 2117,
+   "reuses": 21,
+   "on_explore": [],
+   "thumb": "assets/thumbs/BKGBk584YpYtxBebEQsYSm.jpg"
+  },
+  {
+   "id": "7cCNqKnoFSoib9SuNLB3vk",
+   "url": "https://claude.ai/artifact/7cCNqKnoFSoib9SuNLB3vk",
+   "title": "HTML-in-Canvas Explained",
+   "desc": "",
+   "handle": "felix",
+   "views": 35000,
+   "reuses": 136,
+   "on_explore": [],
+   "thumb": "assets/thumbs/7cCNqKnoFSoib9SuNLB3vk.jpg"
+  },
+  {
+   "id": "CBxLSFEFnojedyQW5L458v",
+   "url": "https://claude.ai/artifact/CBxLSFEFnojedyQW5L458v",
+   "title": "Exploded View",
+   "desc": "",
+   "handle": "felix",
+   "views": 52000,
+   "reuses": 2408,
+   "on_explore": [
+    "hero"
+   ],
+   "thumb": "assets/thumbs/CBxLSFEFnojedyQW5L458v.jpg"
+  },
+  {
+   "id": "Berg7ureW47JTrMNVoH8TU",
+   "url": "https://claude.ai/artifact/Berg7ureW47JTrMNVoH8TU",
+   "title": "Shatter",
+   "desc": "",
+   "handle": "felix",
+   "views": 1823,
+   "reuses": 8,
+   "on_explore": [],
+   "thumb": "assets/thumbs/Berg7ureW47JTrMNVoH8TU.jpg"
+  },
+  {
+   "id": "7QjDeZEKPQUsDUCmFEjvyy",
+   "url": "https://claude.ai/artifact/7QjDeZEKPQUsDUCmFEjvyy",
+   "title": "Tern Terminal",
+   "desc": "",
+   "handle": "felix",
+   "views": 20000,
+   "reuses": 18,
+   "on_explore": [],
+   "thumb": "assets/thumbs/7QjDeZEKPQUsDUCmFEjvyy.jpg"
+  },
+  {
+   "id": "VtYey85VQXYqqfURRYqpiq",
+   "url": "https://claude.ai/artifact/VtYey85VQXYqqfURRYqpiq",
+   "title": "Time Machine",
+   "desc": "",
+   "handle": "felix",
+   "views": 2553,
+   "reuses": 23,
+   "on_explore": [],
+   "thumb": "assets/thumbs/VtYey85VQXYqqfURRYqpiq.jpg"
+  },
+  {
+   "id": "W45hzJe83bsMDFq8iJCp3y",
+   "url": "https://claude.ai/artifact/W45hzJe83bsMDFq8iJCp3y",
+   "title": "Leaf Blower",
+   "desc": "",
+   "handle": "felix",
+   "views": 903,
+   "reuses": 4,
+   "on_explore": [],
+   "thumb": "assets/thumbs/W45hzJe83bsMDFq8iJCp3y.jpg"
+  },
+  {
+   "id": "S9PukxLy7eDkprGFxMiyxq",
+   "url": "https://claude.ai/artifact/S9PukxLy7eDkprGFxMiyxq",
+   "title": "Startup Office Planner",
+   "desc": "",
+   "handle": "felix",
+   "views": 71,
+   "reuses": 8,
+   "on_explore": [],
+   "thumb": "assets/thumbs/S9PukxLy7eDkprGFxMiyxq.jpg"
+  },
+  {
+   "id": "BGY1SztrAYcJQHSsnHHGmp",
+   "url": "https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp",
+   "title": "Saltline",
+   "desc": "",
+   "handle": "felix",
+   "views": 745000,
+   "reuses": 3081,
+   "on_explore": [],
+   "thumb": "assets/thumbs/BGY1SztrAYcJQHSsnHHGmp.jpg"
+  },
+  {
+   "id": "Ug5WLj4QgvCZe2zsKWuZAD",
+   "url": "https://claude.ai/artifact/Ug5WLj4QgvCZe2zsKWuZAD",
+   "title": "Make New Habits Stick",
+   "desc": "",
+   "handle": "josefina",
+   "views": 446,
+   "reuses": 13,
+   "on_explore": [],
+   "thumb": "assets/thumbs/Ug5WLj4QgvCZe2zsKWuZAD.jpg"
+  },
+  {
+   "id": "GE2ufAsuAEvtnjMEQP9zWT",
+   "url": "https://claude.ai/artifact/GE2ufAsuAEvtnjMEQP9zWT",
+   "title": "Go Figure",
+   "desc": "",
+   "handle": "josefina",
+   "views": 1008,
+   "reuses": 29,
+   "on_explore": [],
+   "thumb": "assets/thumbs/GE2ufAsuAEvtnjMEQP9zWT.jpg"
+  },
+  {
+   "id": "JTpZDB3Qt1mmQEqjLkLYsK",
+   "url": "https://claude.ai/artifact/JTpZDB3Qt1mmQEqjLkLYsK",
+   "title": "The Repair Shop",
+   "desc": "",
+   "handle": "josefina",
+   "views": 767,
+   "reuses": 15,
+   "on_explore": [],
+   "thumb": "assets/thumbs/JTpZDB3Qt1mmQEqjLkLYsK.jpg"
+  },
+  {
+   "id": "9F3gHe6cvcz1wE5wbJAD53",
+   "url": "https://claude.ai/artifact/9F3gHe6cvcz1wE5wbJAD53",
+   "title": "fable",
+   "desc": "",
+   "handle": "kev",
+   "views": 1123,
+   "reuses": 23,
+   "on_explore": [],
+   "thumb": "assets/thumbs/9F3gHe6cvcz1wE5wbJAD53.jpg"
+  },
+  {
+   "id": "4dphxR9NS8sxCg6EtEJioH",
+   "url": "https://claude.ai/artifact/4dphxR9NS8sxCg6EtEJioH",
+   "title": "kind",
+   "desc": "",
+   "handle": "kev",
+   "views": 866,
+   "reuses": 8,
+   "on_explore": [],
+   "thumb": "assets/thumbs/4dphxR9NS8sxCg6EtEJioH.jpg"
+  },
+  {
+   "id": "JHCbaW51np85r5r4ArFpLv",
+   "url": "https://claude.ai/artifact/JHCbaW51np85r5r4ArFpLv",
+   "title": "still",
+   "desc": "",
+   "handle": "kev",
+   "views": 136,
+   "reuses": 2,
+   "on_explore": [],
+   "thumb": "assets/thumbs/JHCbaW51np85r5r4ArFpLv.jpg"
+  },
+  {
+   "id": "HZYBfJHPw5KAQ7WvQsf1UR",
+   "url": "https://claude.ai/artifact/HZYBfJHPw5KAQ7WvQsf1UR",
+   "title": "borrowed light",
+   "desc": "",
+   "handle": "kev",
+   "views": null,
+   "reuses": null,
+   "on_explore": [],
+   "thumb": "assets/thumbs/HZYBfJHPw5KAQ7WvQsf1UR.jpg"
+  },
+  {
+   "id": "2may4qCGV2bkDf2SuMhQHY",
+   "url": "https://claude.ai/artifact/2may4qCGV2bkDf2SuMhQHY",
+   "title": "slow light",
+   "desc": "",
+   "handle": "kev",
+   "views": 90,
+   "reuses": 7,
+   "on_explore": [],
+   "thumb": "assets/thumbs/2may4qCGV2bkDf2SuMhQHY.jpg"
+  },
+  {
+   "id": "URiA8PbpUWDbJpzpf3dXZV",
+   "url": "https://claude.ai/artifact/URiA8PbpUWDbJpzpf3dXZV",
+   "title": "what do you love?",
+   "desc": "",
+   "handle": "kev",
+   "views": 60,
+   "reuses": 2,
+   "on_explore": [],
+   "thumb": "assets/thumbs/URiA8PbpUWDbJpzpf3dXZV.jpg"
+  },
+  {
+   "id": "CqPdwKbjQKhkygkatyaTQc",
+   "url": "https://claude.ai/artifact/CqPdwKbjQKhkygkatyaTQc",
+   "title": "dew lover",
+   "desc": "",
+   "handle": "kev",
+   "views": 121,
+   "reuses": 4,
+   "on_explore": [],
+   "thumb": "assets/thumbs/CqPdwKbjQKhkygkatyaTQc.jpg"
+  },
+  {
+   "id": "G72q4vHw3qtsZrfwrSX1Vb",
+   "url": "https://claude.ai/artifact/G72q4vHw3qtsZrfwrSX1Vb",
+   "title": "Ambient Town",
+   "desc": "",
+   "handle": "kieran",
+   "views": 55000,
+   "reuses": 1257,
+   "on_explore": [
+    "hero"
+   ],
+   "thumb": "assets/thumbs/G72q4vHw3qtsZrfwrSX1Vb.jpg"
+  },
+  {
+   "id": "Xd61NHyarvvkPJQEUyZfmi",
+   "url": "https://claude.ai/artifact/Xd61NHyarvvkPJQEUyZfmi",
+   "title": "The Five Breakthroughs of Human Intelligence",
+   "desc": "",
+   "handle": "martin",
+   "views": 4693,
+   "reuses": 102,
+   "on_explore": [],
+   "thumb": "assets/thumbs/Xd61NHyarvvkPJQEUyZfmi.jpg"
+  },
+  {
+   "id": "KvzQFpFf8HCoz9WxQUuA6L",
+   "url": "https://claude.ai/artifact/KvzQFpFf8HCoz9WxQUuA6L",
+   "title": "Tunnel Tops Sunset",
+   "desc": "",
+   "handle": "martin",
+   "views": 39000,
+   "reuses": 998,
+   "on_explore": [
+    "hero"
+   ],
+   "thumb": "assets/thumbs/KvzQFpFf8HCoz9WxQUuA6L.jpg"
+  },
+  {
+   "id": "CDZ8VnmAXtvRPPJUU2Ajvu",
+   "url": "https://claude.ai/artifact/CDZ8VnmAXtvRPPJUU2Ajvu",
+   "title": "The 10 Best Scientific Discoveries of 2026 (So Far)",
+   "desc": "",
+   "handle": "martin",
+   "views": 252,
+   "reuses": null,
+   "on_explore": [],
+   "thumb": "assets/thumbs/CDZ8VnmAXtvRPPJUU2Ajvu.jpg"
+  },
+  {
+   "id": "Ai1xRqLu99yGayPcCYvu4u",
+   "url": "https://claude.ai/artifact/Ai1xRqLu99yGayPcCYvu4u",
+   "title": "The Thanksgiving Table",
+   "desc": "",
+   "handle": "martin",
+   "views": 20,
+   "reuses": 2,
+   "on_explore": [],
+   "thumb": "assets/thumbs/Ai1xRqLu99yGayPcCYvu4u.jpg"
+  },
+  {
+   "id": "XBFjfEMApJ3Z9nMJUBch8N",
+   "url": "https://claude.ai/artifact/XBFjfEMApJ3Z9nMJUBch8N",
+   "title": "Secure or Not",
+   "desc": "",
+   "handle": "martin",
+   "views": 183,
+   "reuses": 3,
+   "on_explore": [],
+   "thumb": "assets/thumbs/XBFjfEMApJ3Z9nMJUBch8N.jpg"
+  },
+  {
+   "id": "PJJSMrNeMP58MWxn3SonRC",
+   "url": "https://claude.ai/artifact/PJJSMrNeMP58MWxn3SonRC",
+   "title": "Not by the Hair",
+   "desc": "",
+   "handle": "nathaniel",
+   "views": 894,
+   "reuses": 12,
+   "on_explore": [],
+   "thumb": "assets/thumbs/PJJSMrNeMP58MWxn3SonRC.jpg"
+  },
+  {
+   "id": "4Azcw8stHjB2QYoLWGjNvX",
+   "url": "https://claude.ai/artifact/4Azcw8stHjB2QYoLWGjNvX",
+   "title": "Figma AI Alt",
+   "desc": "",
+   "handle": "newapp",
+   "views": null,
+   "reuses": null,
+   "on_explore": [],
+   "thumb": "assets/thumbs/4Azcw8stHjB2QYoLWGjNvX.jpg"
+  },
+  {
+   "id": "247Vg3t1VFBMQMKgkhbN95",
+   "url": "https://claude.ai/artifact/247Vg3t1VFBMQMKgkhbN95",
+   "title": "Miro AI Alt",
+   "desc": "",
+   "handle": "newapp",
+   "views": 1,
+   "reuses": null,
+   "on_explore": [],
+   "thumb": "assets/thumbs/247Vg3t1VFBMQMKgkhbN95.jpg"
+  },
+  {
+   "id": "QmN1KhbhqcCMtu3hfpbngU",
+   "url": "https://claude.ai/artifact/QmN1KhbhqcCMtu3hfpbngU",
+   "title": "Photo Editor",
+   "desc": "",
+   "handle": "newapp",
+   "views": null,
+   "reuses": null,
+   "on_explore": [],
+   "thumb": "assets/thumbs/QmN1KhbhqcCMtu3hfpbngU.jpg"
+  },
+  {
+   "id": "2Yo7wHmHtEqnGfvP1rpcxN",
+   "url": "https://claude.ai/artifact/2Yo7wHmHtEqnGfvP1rpcxN",
+   "title": "Xmind AI Alt",
+   "desc": "",
+   "handle": "newapp",
+   "views": 88,
+   "reuses": null,
+   "on_explore": [],
+   "thumb": "assets/thumbs/2Yo7wHmHtEqnGfvP1rpcxN.jpg"
+  },
+  {
+   "id": "1smquJDEao4CY2JmZyYQGY",
+   "url": "https://claude.ai/artifact/1smquJDEao4CY2JmZyYQGY",
+   "title": "AI Design Studio",
+   "desc": "",
+   "handle": "newapp",
+   "views": null,
+   "reuses": null,
+   "on_explore": [],
+   "thumb": "assets/thumbs/1smquJDEao4CY2JmZyYQGY.jpg"
+  },
+  {
+   "id": "TZvveBZQg4mRBxvKWmwg4x",
+   "url": "https://claude.ai/artifact/TZvveBZQg4mRBxvKWmwg4x",
+   "title": "Claude AppStore",
+   "desc": "",
+   "handle": "newapp",
+   "views": 36,
+   "reuses": null,
+   "on_explore": [],
+   "thumb": "assets/thumbs/TZvveBZQg4mRBxvKWmwg4x.jpg"
+  },
+  {
+   "id": "YEiRpvVF5CF2rVZrBeiWrq",
+   "url": "https://claude.ai/artifact/YEiRpvVF5CF2rVZrBeiWrq",
+   "title": "Notion AI Alt",
+   "desc": "",
+   "handle": "newapp",
+   "views": 63,
+   "reuses": 2,
+   "on_explore": [],
+   "thumb": "assets/thumbs/YEiRpvVF5CF2rVZrBeiWrq.jpg"
+  },
+  {
+   "id": "Dd46hUfnQourf3iqXdC7s6",
+   "url": "https://claude.ai/artifact/Dd46hUfnQourf3iqXdC7s6",
+   "title": "Things AI Alt",
+   "desc": "",
+   "handle": "newapp",
+   "views": null,
+   "reuses": null,
+   "on_explore": [],
+   "thumb": "assets/thumbs/Dd46hUfnQourf3iqXdC7s6.jpg"
+  },
+  {
+   "id": "3DfVoB5bvsRF95TeXDKf47",
+   "url": "https://claude.ai/artifact/3DfVoB5bvsRF95TeXDKf47",
+   "title": "Question Lanterns",
+   "desc": "",
+   "handle": "sean",
+   "views": 215,
+   "reuses": 8,
+   "on_explore": [],
+   "thumb": "assets/thumbs/3DfVoB5bvsRF95TeXDKf47.jpg"
+  },
+  {
+   "id": "15K3Kv9KjLqTjtmAoB19dJ",
+   "url": "https://claude.ai/artifact/15K3Kv9KjLqTjtmAoB19dJ",
+   "title": "My Bookshelf",
+   "desc": "",
+   "handle": "tammy",
+   "views": 6682,
+   "reuses": 400,
+   "on_explore": [],
+   "thumb": "assets/thumbs/15K3Kv9KjLqTjtmAoB19dJ.jpg"
+  }
+ ]
+}
